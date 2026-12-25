@@ -1,0 +1,11 @@
+# 365 demostraciones · Tomo 2: de las categorías a la programación probabilística
+
+> Otras 365 demostraciones en orden: categorías, funtores, adjunciones, cálculo λ y mónadas, aplicadas a la probabilidad avanzada hasta fundar un lenguaje de programación probabilística, con su significado, su ejecución y su inferencia.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/365-demostraciones-tomo-2/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/365-demostraciones-tomo-2/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/365-demostraciones-tomo-2/temario.md)

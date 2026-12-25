@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-KX76XF8R');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>365 demostraciones · Tomo 2: de las categorías a la programación probabilística</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Otras 365 demostraciones en orden: categorías, funtores, adjunciones, cálculo λ y mónadas, aplicadas a la probabilidad avanzada hasta fundar un lenguaje de programación probabilística, con su significado, su ejecución y su inferencia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KX76XF8R"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div class="wrap" data-page="index">
+<header class="topbar"><a class="brand" href="index.html">365 demostraciones · <b>Tomo 2</b></a><span class="eyebrow">Libro visual e interactivo · Matemática</span><a class="al-sitio" href="https://aaramirez.github.io/">← Todos los cursos</a></header>
+<div class="layout">
+<nav class="toc" id="toc" aria-label="Ruta de aprendizaje"></nav>
+<main>
+
+<p class="aviso-curado" role="note">El material de Matemática está en proceso de curado: puede tener errores.</p>
+<header class="hero">
+  <span class="eyebrow">Libro visual e interactivo · Matemática</span>
+  <h1>Qué significa un programa que lanza monedas, demostrado paso a paso</h1>
+  <p class="lede">Un programa probabilístico toma muestras, observa datos y responde con una distribución. Para saber qué significa hacen falta mónadas, y para que admita funciones como datos hay que ir más allá de los espacios medibles. Este tomo recorre ese camino desde «un monoide tiene un solo neutro».</p>
+</header>
+
+<section>
+  <h2>Cómo usar este curso</h2>
+  <div class="prose">
+    <p><b>Estado.</b> El curso está en preparación. La <a href="temario.html">tabla de contenido</a> ya tiene los 32 capítulos con sus secciones y sus laboratorios, y está en revisión.</p>
+    <p><b>Para quién es.</b> Para quien hizo el tomo 1. Las primeras cinco etapas piden mucho menos: los días 1 a 45 y 61 a 78 del tomo 1. Leer diagramas, multiplicar matrices estocásticas y leer reglas de tipos se explica desde cero.</p>
+    <p><b>Cómo está hecho.</b> Los 365 días son solo demostraciones; las definiciones van aparte, como teoría de apoyo. Cada día se intenta primero, y su solución está siempre disponible: con una figura, con un laboratorio y escrita línea por línea, con la justificación de cada paso. El número es un orden, no una fecha: se puede empezar cualquier día. Los días con ※ tienen un enunciado que todavía se está contrastando con su artículo original.</p>
+  </div>
+</section>
+<p class="descargas para-ia">Para leerlo con un asistente de IA: <a href="curso-completo.md" download>el curso completo en Markdown (.md)</a><a href="llms.txt">llms.txt</a></p>
+
+<details class="stage" id="temario" open><summary><h2><span class="pn">Empieza aquí</span> Tabla de contenido</h2></summary>
+  <div class="mods">
+    <a class="mod" href="temario.html"><span class="n">≡</span><b>Tabla de contenido</b><p>Cada capítulo con sus secciones y sus laboratorios.</p></a>
+  </div>
+</details>
+
+<details class="stage" id="parte-1" open><summary><h2><span class="pn">Parte 1</span> Monoides, órdenes y categorías</h2><span class="cuenta" data-etapa-cuenta="1"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="monoides"><span class="n">01</span><b>Monoides · días 1 a 8</b><p>Teoría de apoyo: Operación asociativa, neutro, monoide, homomorfismo, palabra, semianillo de pesos [0, ∞], acción.</p></div>
+    <div class="mod soon" data-id="ordenes"><span class="n">02</span><b>Órdenes · días 9 a 14</b><p>Teoría de apoyo: Preorden, orden parcial, función monótona, supremo, retículo completo, conexión de Galois.</p></div>
+    <div class="mod soon" data-id="categorias"><span class="n">03</span><b>Categorías · días 15 a 22</b><p>Teoría de apoyo: Objeto, flecha, composición, identidad, categoría opuesta, categoría producto, matriz estocástica.</p></div>
+    <div class="mod soon" data-id="flechas-especiales"><span class="n">04</span><b>Flechas especiales · días 23 a 35</b><p>Teoría de apoyo: Isomorfismo, monomorfismo, epimorfismo, sección, retracción, objeto terminal, idempotente.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-2" open><summary><h2><span class="pn">Parte 2</span> Funtores, naturalidad y Yoneda</h2><span class="cuenta" data-etapa-cuenta="2"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="funtores"><span class="n">05</span><b>Funtores · días 36 a 48</b><p>Teoría de apoyo: Funtor, funtor contravariante, fiel, pleno, funtor hom, soporte finito.</p></div>
+    <div class="mod soon" data-id="transformaciones-naturales"><span class="n">06</span><b>Transformaciones naturales · días 49 a 59</b><p>Teoría de apoyo: Cuadrado de naturalidad, isomorfismo natural, categoría de funtores.</p></div>
+    <div class="mod soon" data-id="equivalencias-y-yoneda"><span class="n">07</span><b>Equivalencias y Yoneda · días 60 a 70</b><p>Teoría de apoyo: Equivalencia de categorías, esqueleto, funtor representable, elemento universal.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-3" open><summary><h2><span class="pn">Parte 3</span> Límites, adjunciones e inducción</h2><span class="cuenta" data-etapa-cuenta="3"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="productos-y-limites"><span class="n">08</span><b>Productos y límites · días 71 a 89</b><p>Teoría de apoyo: Producto, coproducto, igualador, producto fibrado, cono, límite, colímite.</p></div>
+    <div class="mod soon" data-id="adjunciones"><span class="n">09</span><b>Adjunciones · días 90 a 104</b><p>Teoría de apoyo: Adjunción, unidad, counidad, flecha universal, subcategoría reflexiva.</p></div>
+    <div class="mod soon" data-id="extensiones-de-kan"><span class="n">10</span><b>Extensiones de Kan · días 105 a 108</b><p>Teoría de apoyo: Prehaz, extensión de Kan a la derecha y a la izquierda, categoría coma.</p></div>
+    <div class="mod soon" data-id="induccion-y-coinduccion"><span class="n">11</span><b>Inducción y coinducción · días 109 a 115</b><p>Teoría de apoyo: Álgebra de un funtor, álgebra inicial, plegado, coálgebra final, flujo.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-4" open><summary><h2><span class="pn">Parte 4</span> Categorías monoidales, cerradas y cálculo λ</h2><span class="cuenta" data-etapa-cuenta="4"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="categorias-monoidales"><span class="n">12</span><b>Categorías monoidales · días 116 a 125</b><p>Teoría de apoyo: Producto tensorial, unidad, simetría, diagrama de cuerdas, monoide y comonoide internos, funtor monoidal laxo.</p></div>
+    <div class="mod soon" data-id="categorias-cartesianas-cerradas"><span class="n">13</span><b>Categorías cartesianas cerradas · días 126 a 133</b><p>Teoría de apoyo: Exponencial, evaluación, currificación, álgebra de Heyting.</p></div>
+    <div class="mod soon" data-id="calculo-lambda-con-tipos"><span class="n">14</span><b>Cálculo λ con tipos · días 134 a 155</b><p>Teoría de apoyo: Tipo, término, contexto, sustitución, reducción β, regla η, valor, interpretación en una categoría.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-5" open><summary><h2><span class="pn">Parte 5</span> Mónadas</h2><span class="cuenta" data-etapa-cuenta="5"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="monadas-y-sus-dos-categorias"><span class="n">15</span><b>Mónadas y sus dos categorías · días 156 a 172</b><p>Teoría de apoyo: Mónada, multiplicación, «encadenar» (bind), categoría de Kleisli, álgebra de Eilenberg-Moore, morfismo de mónadas.</p></div>
+    <div class="mod soon" data-id="la-monada-de-las-distribuciones-finitas"><span class="n">16</span><b>La mónada de las distribuciones finitas · días 173 a 181</b><p>Teoría de apoyo: 𝐃, espacio convexo, distribución de distribuciones, promedio.</p></div>
+    <div class="mod soon" data-id="fuerza-conmutatividad-y-combinacion"><span class="n">17</span><b>Fuerza, conmutatividad y combinación · días 182 a 195</b><p>Teoría de apoyo: Fuerza de una mónada, mónada conmutativa, afín, ley distributiva, metalenguaje monádico.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-6" open><summary><h2><span class="pn">Parte 6</span> Espacios borelianos estándar, núcleos y medidas s-finitas</h2><span class="cuenta" data-etapa-cuenta="6"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="espacios-borelianos-estandar"><span class="n">18</span><b>Espacios borelianos estándar · días 196 a 209</b><p>Teoría de apoyo: Espacio polaco, boreliano estándar, topología más fina, conjunto analítico, conjunto G-delta.</p></div>
+    <div class="mod soon" data-id="nucleos"><span class="n">19</span><b>Núcleos · días 210 a 219</b><p>Teoría de apoyo: Núcleo de transición, núcleo de probabilidad, desintegración, igualdad casi segura.</p></div>
+    <div class="mod soon" data-id="medidas-s-finitas"><span class="n">20</span><b>Medidas s-finitas · días 220 a 230</b><p>Teoría de apoyo: Medida s-finita, núcleo s-finito, medida de contar, densidad con valores en [0, ∞].</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-7" open><summary><h2><span class="pn">Parte 7</span> La mónada de Giry y su límite</h2><span class="cuenta" data-etapa-cuenta="7"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="la-construccion"><span class="n">21</span><b>La construcción · días 231 a 241</b><p>Teoría de apoyo: Espacio 𝐆X de probabilidades, evaluación, σ-álgebra de las evaluaciones.</p></div>
+    <div class="mod soon" data-id="su-algebra"><span class="n">22</span><b>Su álgebra · días 242 a 254</b><p>Teoría de apoyo: Fuerza de Giry, acoplamiento, baricentro, codensidad.</p></div>
+    <div class="mod soon" data-id="la-pared-meas-no-es-cerrada"><span class="n">23</span><b>La pared: Meas no es cerrada · días 255 a 265</b><p>Teoría de apoyo: Ordinal numerable, ω₁, jerarquía de Borel, conjunto universal, sección.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-8" open><summary><h2><span class="pn">Parte 8</span> Categorías de Markov</h2><span class="cuenta" data-etapa-cuenta="8"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="copiar-y-borrar"><span class="n">24</span><b>Copiar y borrar · días 266 a 272</b><p>Teoría de apoyo: Categoría de Markov, copia, descarte, estado, flecha determinista, marginal.</p></div>
+    <div class="mod soon" data-id="independencia-y-condicionamiento"><span class="n">25</span><b>Independencia y condicionamiento · días 273 a 284</b><p>Teoría de apoyo: Independencia condicional, condicional, inversa bayesiana, igualdad casi segura, causalidad.</p></div>
+    <div class="mod soon" data-id="teoremas-con-diagramas"><span class="n">26</span><b>Teoremas con diagramas · días 285 a 295</b><p>Teoría de apoyo: Producto de Kolmogorov, estadístico suficiente, objeto de distribuciones, entropía relativa.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-9" open><summary><h2><span class="pn">Parte 9</span> Espacios cuasi-borelianos</h2><span class="cuenta" data-etapa-cuenta="9"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="los-espacios"><span class="n">27</span><b>Los espacios · días 296 a 307</b><p>Teoría de apoyo: Conjunto con elementos aleatorios ℝ → X, morfismo, σ-álgebra inducida.</p></div>
+    <div class="mod soon" data-id="la-monada-de-probabilidad"><span class="n">28</span><b>La mónada de probabilidad · días 308 a 320</b><p>Teoría de apoyo: Medida en un espacio cuasi-boreliano: clase de pares (α, μ), integral, función aleatoria.</p></div>
+    <div class="mod soon" data-id="medidas-con-pesos"><span class="n">29</span><b>Medidas con pesos · días 321 a 325</b><p>Teoría de apoyo: Medida s-finita en Qbs, normalización, evidencia.</p></div>
+  </div>
+</details>
+
+<details class="stage" id="parte-10" open><summary><h2><span class="pn">Parte 10</span> El lenguaje de programación probabilística</h2><span class="cuenta" data-etapa-cuenta="10"></span></summary>
+  <div class="mods">
+    <div class="mod soon" data-id="un-lenguaje-de-primer-orden"><span class="n">30</span><b>Un lenguaje de primer orden · días 326 a 336</b><p>Teoría de apoyo: Tipos ℝ, sumas y productos; muestrear, score, normalizar; juicios probabilísticos y deterministas.</p></div>
+    <div class="mod soon" data-id="un-lenguaje-de-orden-superior"><span class="n">31</span><b>Un lenguaje de orden superior · días 337 a 349</b><p>Teoría de apoyo: Tipos función y tipo de los cálculos, configuración, fuente de azar, semántica operacional, contexto.</p></div>
+    <div class="mod soon" data-id="algoritmos-de-inferencia"><span class="n">32</span><b>Algoritmos de inferencia · días 350 a 365</b><p>Teoría de apoyo: Traza, estimador insesgado, núcleo invariante, balance detallado, remuestreo, variación total.</p></div>
+  </div>
+</details>
+
+
+
+<nav class="pager" id="pager" aria-label="Capítulo anterior y siguiente"></nav>
+</main>
+</div>
+<footer><span>Generado, editado y curado por <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">Alexander A. Ramírez M.</a></span><span>El contenido se comparte bajo la licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0, Atribución/Reconocimiento-CompartirIgual 4.0 Internacional</a>.</span><span>© 2002–<span data-anio>2026</span> Alexander A. Ramírez M. · <a href="https://www.linkedin.com/in/alexander-ramirez-morales/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/aaramirez" target="_blank" rel="noopener">GitHub</a></span><script>document.querySelectorAll('[data-anio]').forEach(function (e) { e.textContent = new Date().getFullYear(); });</script></footer>
+</div>
+<script src="assets/lab.js"></script>
+</body>
+</html>
