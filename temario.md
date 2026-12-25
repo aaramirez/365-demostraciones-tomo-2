@@ -47,6 +47,7 @@ Teoría de apoyo: Preorden, orden parcial, función monótona, supremo, retícul
 Teoría de apoyo: Objeto, flecha, composición, identidad, categoría opuesta, categoría producto, matriz estocástica.
 
 - **Base:** Leer un diagrama de flechas (no cuenta como día)
+- **Base:** Demostrar con diagramas (no cuenta como día)
 - **Base:** Matrices estocásticas: encadenar dos pasos al azar (no cuenta como día)
 - **Día 15. Una sola identidad.** Cada objeto de una categoría tiene exactamente una identidad. *Usa: 1.*
 - **Día 16. Monoides y órdenes son categorías.** Una categoría de un objeto es un monoide; una con a lo sumo una flecha entre dos objetos es un preorden. *Usa: 15.*
@@ -56,6 +57,10 @@ Teoría de apoyo: Objeto, flecha, composición, identidad, categoría opuesta, c
 - **Día 20. La categoría de lo posible.** Los conjuntos con las relaciones forman una categoría, Rel. *Usa: 15.*
 - **Día 21. Dar vuelta las flechas.** Invertir las flechas da una categoría, y hacerlo dos veces devuelve la original. *Usa: 10, 15.*
 - **Día 22. Dos categorías a la vez.** Los pares de objetos y de flechas forman una categoría 𝒞 × 𝒟. *Usa: 15.*
+
+**Laboratorios**
+
+- Persigue el diagrama: elige qué tramo del camino reemplazar, mira cómo se mueve en el dibujo y cómo se escribe cada línea de la demostración
 
 ### 04. Flechas especiales · días 23 a 35
 
